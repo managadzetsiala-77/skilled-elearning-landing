@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --violet: #666ca3;
+  --darkBlue: #13183f;
+  --grey: #83869a;
+  --flamingo: #f74780;
+  --pink: #ffa7c3;
+  --white: #ffffff;
+  --pinkGradient: linear-gradient(to bottom, #f02aa6, #ff6f48);
+  --parpleGradient: linear-gradient(to bottom, #4851ff, #f02aa6);
+  --jakarta: "Plus Jakarta Sans", sans-serif;
+  --fontSizeM: 18px;
+  --blue-pink-hover: linear-gradient(to bottom, #4851ff85, #f02aa781);
+}
+
+body {
+  min-height: 100vh;
+  max-width: 100vw;
+  /* background-color: var(--violet); */
+  font-family: var(--jakarta);
+}
+.headingXL {
+  font-size: 56px;
+  line-height: 70px;
+  font-weight: 800;
+  color: var(--darkBlue);
+}
+.headingL {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 51px;
+  color: var(--darkBlue);
+}
+.headingM {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 40px;
+  color: var(--darkBlue);
+}
+.headings {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 28px;
+  color: var(--darkBlue);
+}
+.bodyM {
+  font-size: var(--fontSizeM);
+  line-height: 28px;
+  font-weight: 400;
+  color: var(--grey);
+}
+.bodyS {
+  font-size: 16px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--grey);
+}
+.btnBlue {
+  background-color: var(--darkBlue);
+  padding: 14px 32px;
+  border-radius: 28px;
+  color: var(--white);
+  border: none;
+  font-size: var(--fontSizeM);
+  font-weight: 700;
+  line-height: 28px;
+  &:hover {
+    background-color: var(--violet);
+  }
+}
+.btnPink {
+  background: var(--pinkGradient);
+  padding: 18px 32px;
+  border-radius: 31px;
+  color: var(--white);
+  border: none;
+  font-size: var(--fontSizeM);
+  font-weight: 700;
+  line-height: 28px;
+  &:hover {
+    opacity: 0.5;
+  }
+}
+
+.btnPurple {
+  background: var(--parpleGradient);
+  padding: 14px 32px;
+  color: var(--white);
+  border: none;
+  border-radius: 28px;
+  font-size: var(--fontSizeM);
+  font-weight: 700;
+  line-height: 28px;
+}

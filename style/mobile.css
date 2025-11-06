@@ -1,0 +1,48 @@
+header {
+  padding: 16px 16px 016px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main {
+  padding: 38px 16px 80px;
+  background: linear-gradient(to bottom, #fff 70%, #daddf5);
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  align-items: flex-start;
+}
+.section-top > img {
+  width: 100%;
+}
+.mobileImg {
+  margin-top: 56px;
+}
+.card {
+  padding: 56px 28px 32px 28px;
+  border-radius: 10px;
+  position: relative;
+}
+.card > img {
+  position: absolute;
+  left: 28px;
+  top: -24px;
+}
+.card > p {
+  margin-top: 16px;
+  margin-bottom: 24px;
+}
+.bot-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+footer {
+  background: var(--darkBlue);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36px 16px;
+}
