@@ -11,8 +11,9 @@
       href="./assets/favicon-32x32.png"
     />
     <link rel="stylesheet" href="./style/global.css" />
-    <link rel="stylesheet" href="./style/index.css" />
     <link rel="stylesheet" href="./style/mobile.css" />
+    <link rel="stylesheet" href="./style/tablet.css" />
+    <link rel="stylesheet" href="./style/desktop.css" />
 
     <title>Frontend Mentor | Skilled e-learning landing page</title>
   </head>
@@ -26,7 +27,7 @@
         <section class="section-top">
           <div class="left">
             <h1 class="headingL">Maximize skill, minimize budget</h1>
-            <p class="bodyS">
+            <p class="bodyS" style="font-weight: 500">
               Our modern courses across a range of in-demand skills will give
               you the knowledge you need to live the life you want.
             </p>
@@ -37,19 +38,23 @@
             src="./starter-code/assets/image-hero-mobile.png"
             alt=""
           />
+          <img
+            class="tabletImg"
+            src="./starter-code/assets/image-hero-tablet.png"
+            alt="image"
+          />
+          <img
+            class="desctopImg"
+            src="./starter-code/assets/image-hero-desktop.png"
+            alt=""
+          />
         </section>
       </section>
       <section class="bot-section">
-        <div class="card">
-          <img src="./starter-code/assets/icon-animation.svg" alt="" />
-          <h3 class="headings" style="font-size: 20px">Animation</h3>
-          <p class="bodyS" style="font-weight: 500">
-            Learn the latest animation techniques to create stunning motion
-            design and captivate your audience.
-          </p>
-          <h4 class="bodyM" style="color: #f74780; font-weight: 700">
-            Get Started
-          </h4>
+        <div id="gragient" class="card">
+          <h3 class="headings" style="color: #fff">
+            Check out our most popular courses!
+          </h3>
         </div>
         <div class="card">
           <img src="./starter-code/assets/icon-animation.svg" alt="" />
@@ -63,33 +68,44 @@
           </h4>
         </div>
         <div class="card">
-          <img src="./starter-code/assets/icon-animation.svg" alt="" />
-          <h3 class="headings" style="font-size: 20px">Animation</h3>
+          <img src="./starter-code/assets/icon-design.svg" alt="" />
+          <h3 class="headings" style="font-size: 20px">Design</h3>
           <p class="bodyS" style="font-weight: 500">
-            Learn the latest animation techniques to create stunning motion
-            design and captivate your audience.
+            Create beautiful, usable interfaces to help shape the future of how
+            the web looks.
           </p>
           <h4 class="bodyM" style="color: #f74780; font-weight: 700">
             Get Started
           </h4>
         </div>
         <div class="card">
-          <img src="./starter-code/assets/icon-animation.svg" alt="" />
-          <h3 class="headings" style="font-size: 20px">Animation</h3>
+          <img src="./starter-code/assets/icon-photography.svg" alt="" />
+          <h3 class="headings" style="font-size: 20px">Photography</h3>
           <p class="bodyS" style="font-weight: 500">
-            Learn the latest animation techniques to create stunning motion
-            design and captivate your audience.
+            Explore critical fundamentals like lighting, composition, and focus
+            to capture exceptional photos.
           </p>
           <h4 class="bodyM" style="color: #f74780; font-weight: 700">
             Get Started
           </h4>
         </div>
         <div class="card">
-          <img src="./starter-code/assets/icon-animation.svg" alt="" />
-          <h3 class="headings" style="font-size: 20px">Animation</h3>
+          <img src="./starter-code/assets/icon-crypto.svg" alt="" />
+          <h3 class="headings" style="font-size: 20px">Crypto</h3>
           <p class="bodyS" style="font-weight: 500">
-            Learn the latest animation techniques to create stunning motion
-            design and captivate your audience.
+            All you need to know to get started investing in crypto. Go from
+            beginner to advanced with this 54 hour course.
+          </p>
+          <h4 class="bodyM" style="color: #f74780; font-weight: 700">
+            Get Started
+          </h4>
+        </div>
+        <div class="card">
+          <img src="./starter-code/assets/icon-business.svg" alt="" />
+          <h3 class="headings" style="font-size: 20px">Business</h3>
+          <p class="bodyS" style="font-weight: 500">
+            A step-by-step playbook to help you start, scale, and sustain your
+            business without outside investment.
           </p>
           <h4 class="bodyM" style="color: #f74780; font-weight: 700">
             Get Started

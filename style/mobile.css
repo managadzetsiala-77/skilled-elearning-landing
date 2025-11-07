@@ -14,11 +14,15 @@ main {
   gap: 35px;
   align-items: flex-start;
 }
-.section-top > img {
+.mobileImg{
   width: 100%;
 }
 .mobileImg {
   margin-top: 56px;
+}
+#gragient{
+  padding: 24px 28px 32px 28px ;
+  background: linear-gradient(to bottom, #f02aa6, #ff6f48);
 }
 .card {
   padding: 56px 28px 32px 28px;
@@ -45,4 +49,10 @@ footer {
   align-items: center;
   justify-content: space-between;
   padding: 36px 16px;
+}
+.tabletImg{
+  display: none;
+}
+.desctopImg{
+  display: none;
 }

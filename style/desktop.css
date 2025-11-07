@@ -1,0 +1,50 @@
+@media (min-width: 1440px) {
+  body {
+    background-color: aqua;
+  }
+  header {
+    padding: 39px 165px 0 165px;
+  }
+  main {
+    padding: 185px 165px 145px 165px;
+  }
+  .desctopImg {
+    display: block !important;
+    position: absolute;
+    right: -350px;
+    top: -150px;
+  }
+
+  .tabletImg {
+    display: none !important;
+  }
+
+  .left {
+    max-width: 457px;
+    gap: 0;
+    h1 {
+      font-size: 50px;
+      font-weight: 800;
+      line-height: normal;
+    }
+
+    p {
+      margin-top: 30px;
+      margin-bottom: 40px;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+    }
+  }
+  .card {
+    max-width: 350px;
+    height: 322px;
+  }
+  .bot-section {
+    row-gap: 80px;
+    column-gap: 30px;
+  }
+  footer {
+    padding: 32px 165px;
+  }
+}
